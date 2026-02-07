@@ -1,0 +1,8 @@
+com\codedoctor\model\Issue.class
+com\codedoctor\model\AnalysisReport.class
+com\codedoctor\service\ASTService.class
+com\codedoctor\controller\AnalysisController.class
+com\codedoctor\CodeDoctorApplication.class
+com\codedoctor\controller\WebController.class
+com\codedoctor\service\AIService.class
+com\codedoctor\service\ExecutionService.class
